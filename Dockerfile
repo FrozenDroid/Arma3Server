@@ -11,8 +11,8 @@ RUN apt-get update \
         lib32stdc++6 \
         lib32gcc-s1 \
         libcurl4 \
-+       libavahi-client3 \
-+       libavahi-common3 \        
+        libavahi-client3 \
+        libavahi-common3 \
         wget \
         ca-certificates \
     && \
